@@ -9,7 +9,7 @@ export default function AboutHero({ content }) {
     >
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16 lg:px-8 lg:py-28">
         <div>
-          <p className="inline-block border-l-4 border-amber-400 pl-3 text-sm font-semibold tracking-wide text-emerald-800 dark:text-amber-300">
+          <p className="inline-block border-l-4 mt-8 border-amber-400 pl-3 text-sm font-semibold tracking-wide text-emerald-800 dark:text-amber-300">
             {content.eyebrow}
           </p>
           <h1

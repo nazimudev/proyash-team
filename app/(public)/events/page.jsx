@@ -13,7 +13,7 @@ import React from "react";
 
 export default async function GalleryPage() {
   const galleryCategories = [
-    { id: "all", label: "All Photos" },
+    { id: "all", label: "Events and Activities" },
     { id: "healthcare", label: "Healthcare" },
     { id: "education", label: "Education & Awareness" },
     { id: "humanitarian", label: "Humanitarian Assistance" },

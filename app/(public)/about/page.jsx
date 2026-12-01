@@ -37,7 +37,11 @@ const AboutPage = () => {
       <OrganizationIntro content={organizationIntro} />
       <OrganizationStory content={organizationStory} />
       <GoalsSection content={goals} />
-      <VisionMission vision={vision} mission={mission} draftLabel={draftBadgeLabel} />
+      <VisionMission
+        vision={vision}
+        mission={mission}
+        draftLabel={draftBadgeLabel}
+      />
       <CoreValues content={coreValues} />
       <FounderProfile content={founder} />
       <FounderMessage content={founderMessage} founder={founder} />

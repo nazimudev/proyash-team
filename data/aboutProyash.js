@@ -262,15 +262,44 @@ export const founder = [
 /* Section 7 — Founder's message */
 export const founderMessage = {
   id: "founder-message",
-  title: "A Word from Our Founder",
-  subtitle: "",
-  isPlaceholder: true, // set to false once the official message is provided
-  placeholderNotice:
-    "Draft Placeholder — This Is Not the Founder's Actual Statement",
-  // Replace with the founder's authentic message. One string per paragraph.
-  paragraphs: [
-    "[Insert the message written or approved by the founder here.]",
-    "[Add the founder's personal thoughts about Proyash's purpose, vision, and invitation to others, using their own words.]",
+  title: "Founder's Message",
+  subtitle: "Our vision, commitment and journey",
+  messages: [
+    {
+      id: 1,
+      founder: {
+        name: "Md. Soa Alif Siddique Taj",
+        designation: "Founder & President",
+        portrait: {
+          src: "/images/about/taz1.jpeg", // e.g. "/images/founder.jpg" (file must exist in /public)
+          width: 800,
+          height: 1000,
+          alt: "Portrait of the founder of Proyash", // update with the founder's name
+        },
+      },
+      paragraphs: [
+        "Message from the Founder & President",
+        "When I founded Proyash, I had a simple vision: to bring people together through kindness, compassion, and a shared sense of responsibility towards society. I believe that meaningful change begins when we recognise the importance of standing beside one another.",
+        "At Proyash, we aspire to build a society where everyone can live with dignity, equality, and hope. Through humanitarian assistance, educational initiatives, healthcare services, environmental awareness, and community development, we are doing our part to make a positive difference in people’s lives.",
+        "For me, leadership has never been about holding a position or receiving recognition. It is about taking responsibility, leading by example, and encouraging others to serve humanity with sincerity and compassion.",
+        "I am incredibly grateful to our members, volunteers, well-wishers, and supporters who have stood beside us throughout this journey. Their dedication and willingness to serve others are what make Proyash truly special.",
+        "Beyond our humanitarian activities, I hope Proyash inspires the younger generation to become more compassionate, socially responsible, and committed to others' well-being.",
+        "We know that we cannot change the world overnight, but I believe that every small effort matters. Together, we can build a better society where humanity comes first and no one feels forgotten.",
+        '"Hands and Hearts for Humanity."',
+      ],
+    },
+    // {
+    //   id: 2,
+    //   founder: {
+    //     name: "Another Founder",
+    //     designation: "Co-Founder",
+    //     portrait: "/images/founder-2.jpg",
+    //   },
+    //   paragraphs: [
+    //     "We are committed to helping disadvantaged communities.",
+    //     "Together, we hope to build a better future.",
+    //   ],
+    // },
   ],
 };
 

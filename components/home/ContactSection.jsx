@@ -5,7 +5,7 @@ import FacebookIcon from "@/components/ui/FacebookIcon";
 import { site, links } from "@/data/site";
 import Link from "next/link";
 import YouTubeIcon from "../ui/YouTubeIcon";
-import { InstagramIcon, LinkedInIcon } from "../ui/SocialIcons";
+import { InstagramIcon, LinkedInIcon, TwitterIcon } from "../ui/SocialIcons";
 
 export default function ContactSection() {
   return (
@@ -108,6 +108,24 @@ export default function ContactSection() {
                     <p className="mt-0.5 text-muted">
                       instagram.com/proyash_team
                     </p>
+                    <span className="sr-only">(opens in a new tab)</span>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a
+                  href={links.x.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-start gap-4 p-5 transition-colors hover:bg-mist/60 sm:p-6"
+                >
+                  <TwitterIcon
+                    size={22}
+                    className="mt-0.5 shrink-0 text-forest"
+                  />
+                  <div>
+                    <p className="text-sm font-bold text-ink">Twitter</p>
+                    <p className="mt-0.5 text-muted">x.com/Proyash_Team</p>
                     <span className="sr-only">(opens in a new tab)</span>
                   </div>
                 </a>

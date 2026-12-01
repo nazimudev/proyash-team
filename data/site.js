@@ -6,6 +6,7 @@ export const site = {
   linkedinUrl: "https://www.linkedin.com/company/proyash-team/",
   youtubeUrl: "https://youtube.com/@proyash_team",
   instagramUrl: "https://www.instagram.com/proyash_team",
+  xUrl: "https://x.com/Proyash_Team",
 };
 
 export const develop = {
@@ -32,6 +33,10 @@ export const links = {
   },
   instagram: {
     href: site.instagramUrl,
+    external: true,
+  },
+  x: {
+    href: site.xUrl,
     external: true,
   },
   donation: { href: "/donation" },

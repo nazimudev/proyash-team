@@ -1,4 +1,4 @@
-import { MapPin } from "lucide-react";
+import { MapPin, HeartHandshake } from "lucide-react";
 import Container from "@/components/ui/Container";
 import Button from "@/components/ui/Button";
 import Photo from "@/components/ui/Photo";
@@ -74,11 +74,41 @@ export default function HeroSection() {
             </div>
           </div>
 
-          <div
-            className="rise relative pb-10 lg:col-span-6"
-            style={{ "--i": 2 }}
-          >
+          <div className="rise relative lg:col-span-6" style={{ "--i": 2 }}>
             <HeroSlider />
+
+            {/* Donation Section */}
+            <div className="mt-10">
+              <div className="relative rounded-2xl border border-forest/15 bg-white p-6 sm:p-8 shadow-sm">
+                <div className="flex flex-col items-center text-center gap-4 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
+                  <div className="flex flex-col items-center gap-2 sm:items-start">
+                    <div className="flex items-center justify-center gap-2 rounded-full bg-forest/10 px-4 py-3 sm:px-5 sm:py-4">
+                      <HeartHandshake
+                        size={24}
+                        className="text-forest"
+                        aria-hidden="true"
+                      />
+                    </div>
+                    <div>
+                      <h4 className="text-lg font-bold text-ink sm:text-xl">
+                        Make a Difference Today
+                      </h4>
+                      <p className="text-sm text-muted">
+                        Your contribution helps us reach more communities in
+                        need
+                      </p>
+                    </div>
+                  </div>
+                  <Button
+                    href="/donation"
+                    size="lg"
+                    className="whitespace-nowrap bg-forest hover:bg-forest/90 text-white py-2 px-3 "
+                  >
+                    Donate Now
+                  </Button>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </Container>

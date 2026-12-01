@@ -17,7 +17,7 @@ export default function GalleryHero() {
       <Container className="relative">
         <p className="mt-10 flex items-center gap-3 text-sm font-bold tracking-wide text-forest">
           <span aria-hidden="true" className="h-px w-8 bg-current" />
-          Our events
+          Events and Activities
         </p>
         <h1 className="mt-4 max-w-2xl text-balance text-2xl font-extrabold leading-[1.06] tracking-tight text-ink sm:text-3xl lg:text-4xl">
           Our Actions, Our Impact
