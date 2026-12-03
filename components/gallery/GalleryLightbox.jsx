@@ -58,7 +58,7 @@ export default function GalleryLightbox({
       : null;
 
   const navBtn =
-    "grid size-10 sm:size-12 shrink-0 place-items-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/25 disabled:cursor-not-allowed disabled:opacity-30";
+    "grid size-10 sm:size-11 shrink-0 place-items-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/25 disabled:cursor-not-allowed disabled:opacity-30";
 
   return (
     <dialog
@@ -71,8 +71,8 @@ export default function GalleryLightbox({
       {image && (
         <div className="flex h-full min-h-0 flex-col">
           {/* Header */}
-          <header className="flex shrink-0 items-start justify-between gap-3 px-4 py-3 sm:px-8 sm:py-4">
-            <div className="order-1 min-w-0">
+          <header className="flex shrink-0 items-start justify-between gap-3 px-4 pt-3 pb-2 sm:px-8 sm:pt-5 sm:pb-3">
+            <div className="min-w-0">
               <p className="text-xs font-bold text-fresh sm:text-sm">
                 {labelOf[image.category] ?? image.category}
               </p>
@@ -81,7 +81,7 @@ export default function GalleryLightbox({
                 {image.title}
               </h2>
 
-              <p className="mt-1 text-xs text-white/70" aria-live="polite">
+              <p className="mt-1 text-xs text-white/60" aria-live="polite">
                 Photo {index + 1} of {images.length}
               </p>
             </div>
@@ -90,13 +90,13 @@ export default function GalleryLightbox({
               type="button"
               onClick={onClose}
               aria-label="Close photo viewer"
-              className="order-2 grid size-10 shrink-0 place-items-center rounded-full bg-white/10 transition hover:bg-white/25 sm:size-12"
+              className="grid size-10 shrink-0 place-items-center rounded-full bg-white/10 transition hover:bg-white/25 sm:size-11"
             >
               <X size={22} aria-hidden="true" />
             </button>
           </header>
 
-          {/* Image area */}
+          {/* Image */}
           <div
             className="relative mx-3 min-h-0 flex-1 sm:mx-8"
             onClick={(e) => {
@@ -121,8 +121,33 @@ export default function GalleryLightbox({
             )}
           </div>
 
-          {/* Footer */}
-          <footer className="flex shrink-0 items-center gap-3 px-3 py-3 sm:gap-5 sm:px-8 sm:py-4">
+          {/* Content */}
+          <section className="shrink-0 px-4 pt-3 pb-2 text-center sm:px-8 sm:pt-4">
+            <div className="mx-auto max-w-3xl space-y-1.5 text-xs text-white/80 sm:text-sm">
+              {(image.dateLabel || image.location) && (
+                <p className="font-semibold text-white/90">
+                  {[image.dateLabel, image.location]
+                    .filter(Boolean)
+                    .join(" · ")}
+                </p>
+              )}
+
+              {image.caption && (
+                <p className="wrap-break-word leading-relaxed">
+                  {image.caption}
+                </p>
+              )}
+
+              {!image.isVerified && (
+                <p className="text-xs text-white/50">
+                  Illustrative image, not a record of an actual activity.
+                </p>
+              )}
+            </div>
+          </section>
+
+          {/* Navigation */}
+          <footer className="flex shrink-0 items-center justify-center gap-5 px-4 pt-2 pb-4 sm:pb-5">
             <button
               type="button"
               onClick={() => onNavigate(index - 1)}
@@ -133,29 +158,9 @@ export default function GalleryLightbox({
               <ChevronLeft size={22} aria-hidden="true" />
             </button>
 
-            <div className="min-w-0 flex-1 overflow-y-auto text-center text-xs text-white/80 sm:text-sm max-h-24 sm:max-h-32">
-              <div className="space-y-1">
-                {[image.dateLabel, image.location]
-                  .filter(Boolean)
-                  .join(" · ") && (
-                  <p className="font-semibold">
-                    {[image.dateLabel, image.location]
-                      .filter(Boolean)
-                      .join(" · ")}
-                  </p>
-                )}
-
-                {image.caption && (
-                  <p className="wrap-break-word">{image.caption}</p>
-                )}
-
-                {!image.isVerified && (
-                  <p className="text-xs text-white/60">
-                    Illustrative image, not a record of an actual activity.
-                  </p>
-                )}
-              </div>
-            </div>
+            <span className="min-w-12 text-center text-xs font-semibold text-white/60">
+              {index + 1} / {images.length}
+            </span>
 
             <button
               type="button"

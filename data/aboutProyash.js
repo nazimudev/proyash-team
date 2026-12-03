@@ -288,18 +288,30 @@ export const founderMessage = {
         '"Hands and Hearts for Humanity."',
       ],
     },
-    // {
-    //   id: 2,
-    //   founder: {
-    //     name: "Another Founder",
-    //     designation: "Co-Founder",
-    //     portrait: "/images/founder-2.jpg",
-    //   },
-    //   paragraphs: [
-    //     "We are committed to helping disadvantaged communities.",
-    //     "Together, we hope to build a better future.",
-    //   ],
-    // },
+    {
+      id: 2,
+      founder: {
+        name: "Selim Talukdar",
+        designation: "Founder & General Secretary",
+        portrait: {
+          src: "/images/about/selim.jpg", // e.g. "/images/founder.jpg" (file must exist in /public)
+          width: 800,
+          height: 1000,
+          alt: "Portrait of the founder of Proyash", // update with the founder's name
+        },
+      },
+      paragraphs: [
+        "Message from the Founder & General Secretary",
+        "When we started Proyash in May 2024, it was driven by a simple belief: even the smallest effort can create meaningful change when people come together with a shared purpose. What began as an initiative gradually became a platform for young people to turn their sense of responsibility into meaningful action.",
+        "Throughout this journey, I have learned that building an organization is not simply about organizing events or providing assistance. It is about building trust, developing people, creating opportunities, and inspiring a generation to take responsibility for the society they live in.",
+        "At Proyash, we believe that sustainable change requires more than temporary support. It requires empowering communities, ensuring equal opportunities, promoting education and healthcare, protecting our environment, and encouraging young people to become responsible leaders.",
+        "Our journey has come with challenges, limitations, and countless learning experiences. But every initiative and every individual who has joined us has strengthened our determination to move forward. I believe that the true strength of Proyash lies not in any individual, but in the collective dedication of its members and volunteers.",
+        "Looking ahead, my vision is to see Proyash grow into a credible, impactful, and sustainable organization that creates opportunities for young people to lead positive change and contributes meaningfully to society.",
+        "I hope that Proyash will always remain a platform where compassion inspires action, leadership comes with responsibility, and humanity remains at the heart of everything we do.",
+        "The journey is still ongoing, and there is much more to accomplish. With dedication, integrity, and collective effort, I believe we can turn our shared vision into lasting impact.",
+        "Hands and Hearts for Humanity .",
+      ],
+    },
   ],
 };
 
